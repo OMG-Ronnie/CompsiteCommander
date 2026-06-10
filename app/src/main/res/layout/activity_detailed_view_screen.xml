@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#86af49"
+    tools:context=".DetailedViewScreen">
+
+
+    <?xml version="1.0" encoding="utf-8"?>
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <Button
+            android:id="@+id/btnDisplayGear"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Display Gear List" />
+
+        <TableLayout
+            android:id="@+id/tableGear"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:stretchColumns="*"
+            android:visibility="invisible">
+
+            <!-- Header Row -->
+            <TableRow>
+
+                <TextView
+                    android:text="Item"
+                    android:textStyle="bold"
+                    android:padding="8dp" />
+
+                <TextView
+                    android:text="Category"
+                    android:textStyle="bold"
+                    android:padding="8dp" />
+
+                <TextView
+                    android:text="Quantity"
+                    android:textStyle="bold"
+                    android:padding="8dp" />
+
+                <TextView
+                    android:text="Comments"
+                    android:textStyle="bold"
+                    android:padding="8dp" />
+            </TableRow>
+
+            <!-- Row 1 -->
+            <TableRow>
+
+                <TextView
+                    android:text="Tent"
+                    android:padding="8dp" />
+
+                <TextView
+                    android:text="Shelter"
+                    android:padding="8dp" />
+
+                <TextView
+                    android:text="10"
+                    android:padding="8dp" />
+
+                <TextView
+                    android:text="Sleeps 2"
+                    android:padding="8dp" />
+
+
+            </TableRow>
+
+            <!-- Row 2 -->
+            <TableRow>
+
+                <TextView
+                    android:text="Flashlight"
+                    android:padding="8dp" />
+
+                <TextView
+                    android:text="Equipment"
+                    android:padding="8dp" />
+
+                <TextView
+                    android:text="9"
+                    android:padding="8dp" />
+
+                <TextView
+                    android:text="Light up the room"
+                    android:padding="8dp" />
+            </TableRow>
+
+            <!-- Row 3 -->
+            <TableRow>
+
+                <TextView
+                    android:text="Sausages"
+                    android:padding="8dp" />
+
+                <TextView
+                    android:text="Food"
+                    android:padding="8dp" />
+
+                <TextView
+                    android:text="10"
+                    android:padding="8dp" />
+
+                <TextView
+                    android:text="To make Hotdogs"
+                    android:padding="8dp" />
+            </TableRow>
+
+        </TableLayout>
+
+        <Button
+            android:id="@+id/btnBackToBase"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Back to Base" />
+
+    </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>

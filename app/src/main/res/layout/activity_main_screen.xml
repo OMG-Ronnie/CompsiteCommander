@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#86af49"
+    tools:context=".MainScreen">
+
+    <Button
+        android:id="@+id/btnAddGear1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add Tent"
+        tools:layout_editor_absoluteX="0dp"
+        tools:layout_editor_absoluteY="150dp" />
+
+    <Button
+        android:id="@+id/btnAddGear2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add Flashlight"
+        tools:layout_editor_absoluteX="0dp"
+        tools:layout_editor_absoluteY="341dp" />
+
+    <Button
+        android:id="@+id/btnAddGear3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add Sausages"
+        tools:layout_editor_absoluteX="-16dp"
+        tools:layout_editor_absoluteY="511dp" />
+
+    <ImageView
+        android:id="@+id/imageView2"
+        android:layout_width="178dp"
+        android:layout_height="116dp"
+        app:srcCompat="@drawable/flash_light"
+        tools:layout_editor_absoluteX="116dp"
+        tools:layout_editor_absoluteY="231dp" />
+
+    <ImageView
+        android:id="@+id/imageView3"
+        android:layout_width="178dp"
+        android:layout_height="90dp"
+        app:srcCompat="@drawable/tent"
+        tools:layout_editor_absoluteX="116dp"
+        tools:layout_editor_absoluteY="60dp" />
+
+    <ImageView
+        android:id="@+id/imageView4"
+        android:layout_width="182dp"
+        android:layout_height="88dp"
+        app:srcCompat="@drawable/sausages"
+        tools:layout_editor_absoluteX="112dp"
+        tools:layout_editor_absoluteY="401dp" />
+
+    <TextView
+        android:id="@+id/txtTotalItems"
+        android:layout_width="104dp"
+        android:layout_height="45dp"
+        android:text=""
+        tools:layout_editor_absoluteX="153dp"
+        tools:layout_editor_absoluteY="623dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
